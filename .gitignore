@@ -1,0 +1,11 @@
+# Local LaTeX build artifacts
+auxil/
+out/
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.fls
+*.fdb_latexmk
+*.xdv
