@@ -1,0 +1,188 @@
+% Copyright (c) 2024 Denis Faraci
+
+\documentclass[8.5pt]{article}
+
+\usepackage[a4paper, margin=0.55in, headsep=0pt, footskip=0pt]{geometry}
+\usepackage{fontspec}
+\setmainfont{Liberation Sans}
+
+\usepackage[
+    colorlinks=true,
+    urlcolor=black
+]{hyperref}
+
+\usepackage{titlesec}
+\usepackage{enumitem}
+
+\pagestyle{empty}
+\flushbottom
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2.5pt}
+
+
+% Section formatting
+\titleformat{\section}
+{\normalsize\bfseries}
+{}
+{0pt}
+{\MakeUppercase}
+
+\titlespacing*{\section}
+{0pt}
+{8pt}
+{3pt}
+
+\newcommand{\sectionline}{
+    \vspace{-2pt}
+    \hrule
+    \vspace{1pt}
+}
+
+\newcommand{\cvsection}[1]{
+    \section*{#1}
+    \sectionline
+}
+
+
+\setlist[itemize]{
+    leftmargin=12pt,
+    nosep,
+    topsep=2pt,
+    itemsep=2pt
+}
+
+
+\begin{document}
+
+
+% =====================
+% HEADER
+% =====================
+
+    {\Huge\textbf{Denis Faraci}}
+    \\
+    {\textbf{Gameplay Systems Programmer}}
+
+    Milan, Italy \textbar\
+    denis.faraci.dev@gmail.com \textbar\
+    \href{https://zvoyder.github.io}{Portfolio}
+    \textbar\
+    \href{https://github.com/zvoyder}{GitHub}
+    \textbar\
+    \href{https://store.steampowered.com/curator/46010347}{Playable Builds}
+
+
+% =====================
+% SUMMARY
+% =====================
+
+    \cvsection{Summary}
+
+    Gameplay Systems Programmer with 2+ years of hands-on game development in \textbf{Unreal Engine 5 and C++}.
+    I work with the independent Villains Studio team (since October 2024), building squad AI, multiplayer gameplay and reusable systems that designers can configure.
+
+    \textbf{Golem Rumble} is a multiplayer arena game with RTS elements, available in Steam Early Access.
+    \textbf{Negative Edge} has a playable Steam demo and was showcased at Gamescom and DevGAMM.
+
+
+% =====================
+% SKILLS
+% =====================
+
+    \cvsection{Skills}
+
+    \begin{itemize}
+        \item \textbf{C++20}: Modular architecture, multithreading, memory management and performance optimization.
+        \item \textbf{Game AI}: GOAP, squad coordination, perception, Behavior Trees and StateTree.
+        \item \textbf{Gameplay Systems}: Multiplayer match flow, RPG systems, inventory, save systems and progression.
+        \item \textbf{Unreal Engine 5}: C++ and Blueprints, Gameplay Framework, replication, Unreal Insights and editor utilities.
+        \item \textbf{Tools \& Workflow}: Git, Git-Flow, Python, Jira and CI/CD.
+    \end{itemize}
+
+
+% =====================
+% EXPERIENCE
+% =====================
+
+    \cvsection{Experience}
+
+    \textbf{Villains Studio - Golem Rumble} \textemdash\ Gameplay Programmer
+    \hfill
+    \textit{Unreal Engine 5.5 | Mar 2026 -- Apr 2026}
+
+    \begin{itemize}
+        \item Implemented squad management, minion AI and match flow for a multiplayer arena with RTS elements.
+        \item Built a state-machine-driven tutorial and a modular Battle Pass with cosmetic management and save data.
+        \item \textbf{Result:} \href{https://store.steampowered.com/app/4461610/Golem_Rumble/}{Steam Early Access}; showcased at \textbf{IGDA}.
+    \end{itemize}
+
+    \vspace{2pt}
+
+    \textbf{Villains Studio - Negative Edge} \textemdash\ Gameplay Programmer
+    \hfill
+    \textit{Unreal Engine 5.5 | Nov 2024 -- Jul 2026}
+
+    \begin{itemize}
+        \item Built \textbf{VGOAP}, a multithreaded C++ planner with reusable AI configurations, adopted across multiple projects.
+        \item Collaborated with design, art and audio to build RPG, inventory and UI systems.
+        \item \textbf{Result:} \href{https://store.steampowered.com/app/4825940/Negative_Edge_Demo/}{Playable Steam demo}; showcased at \textbf{Gamescom} and \textbf{DevGAMM}.
+    \end{itemize}
+
+    \vspace{2pt}
+
+    \textbf{Independent - Weabot} \textemdash\ Gameplay Programmer
+    \hfill
+    \textit{Unreal Engine 5.3 | Jan 2024 -- Jul 2024}
+
+    \begin{itemize}
+        \item Designed modular gameplay architecture for quests, inventory, saves and AI with designers and artists.
+        \item \textbf{Result:} \href{https://store.steampowered.com/app/4075260/Weabot/}{Playable Steam demo}.
+    \end{itemize}
+
+    \vspace{2pt}
+
+    \textbf{Independent - Self} \textemdash\ Sole Programmer
+    \hfill
+    \textit{Unreal Engine 5.4 | Nov 2024 -- Dec 2024}
+
+    \begin{itemize}
+        \item Designed the project architecture and built the input replay system that drives the central gameplay mechanic.
+        \item \textbf{Result:} Playable prototype on Itch.io; showcased at \textbf{IGDA}.
+    \end{itemize}
+
+% =====================
+% EDUCATION
+% =====================
+
+    \cvsection{Education}
+
+    \textbf{Event Horizon School}
+    \hfill
+    \textit{Oct 2022 -- Oct 2025}
+
+    Game Programming course (1000+ hours) focused on Unity C\# and Unreal Engine C++.
+    \noindent\hfill\textbf{Final Grade: 30/30}\par
+
+    \vspace{1pt}
+
+    \textbf{I.T.I.S. ``C. Facchinetti''}
+    \hfill
+    \textit{Sep 2015 -- Oct 2022}
+
+    Computer Science and Software Engineering program.
+    \noindent\hfill\textbf{Final Grade: 94/100}\par
+
+    \vspace{2pt}
+
+% =====================
+% LANGUAGES
+% =====================
+    \cvsection{Languages}
+    \textbf{Italian} – Native; \textbf{English} – B2 Professional working proficiency.
+
+    \centerline{
+        \scriptsize
+        I authorize the processing of my personal data contained in my CV in accordance with Legislative Decree 196/2003 and the GDPR (EU Regulation 2016/679).
+    }
+\end{document}
+
